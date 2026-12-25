@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./assets/hero-atelier.svg" alt="Phạm Duy Chánh — Nocturne Atelier" />
+  <img width="100%" src="./assets/hero-atelier.svg" alt="Duy Chanh — Nocturne Atelier" />
 </div>
 
 <br/>
@@ -25,14 +25,14 @@
 </div>
 
 <div align="center">
-  <i>I build mobile apps that feel effortless, indie games that feel alive, and engineering systems that age gracefully.<br/>
-  From 60 FPS Flutter &amp; native Android craft to Unity 2D worlds, Laravel APIs, browser tools, and AI agent playbooks.</i>
+  <i>Mobile Developer focused on crafting smooth 60 FPS Flutter &amp; native Android apps.<br/>
+  Learning backend along the way, streamlining work with AI agents, and vibe-coding 2D games just for fun.</i>
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="./assets/focus-craft.svg" alt="Curated Disciplines & 2026 Core Focus" />
+  <img width="100%" src="./assets/focus-craft.svg" alt="Curated Disciplines & Honest Focus" />
 </div>
 
 <div align="center">
@@ -50,33 +50,33 @@
       <code>AI Agents</code> · <code>Flutter</code> · <code>Android</code> · <code>Shell</code>
     </td>
     <td width="50%" valign="top">
-      <b>◈ <a href="https://github.com/Chanhpd/arrow_puzzle">arrow_puzzle</a></b> ↗<br/>
-      <i>Grid-based 2D puzzle escape game crafted with crisp directional choreography and responsive motion.</i><br/><br/>
-      <code>Flutter</code> · <code>Dart</code> · <code>Flame Engine</code>
+      <b>◈ <a href="https://github.com/Chanhpd/Spotify-With-Flutter">Spotify-With-Flutter</a></b> ↗<br/>
+      <i>Atmospheric music player client built in Flutter focusing on fluid transitions and clean playback UX.</i><br/><br/>
+      <code>Flutter</code> · <code>Dart</code> · <code>Mobile UI</code>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b>◈ <a href="https://github.com/Chanhpd/chinese-laravel">chinese-laravel</a></b> ↗<br/>
-      <i>Structured RESTful API backend powering cross-platform Chinese language &amp; grammar learning apps.</i><br/><br/>
-      <code>PHP</code> · <code>Laravel</code> · <code>MySQL</code>
-    </td>
     <td width="50%" valign="top">
       <b>◈ <a href="https://github.com/Chanhpd/lower-brightness">lower-brightness</a></b> ↗<br/>
       <i>Minimal native Android night-mode overlay dimming screen luminance smoothly beyond system limits.</i><br/><br/>
       <code>Kotlin</code> · <code>Android Native</code>
     </td>
+    <td width="50%" valign="top">
+      <b>◈ <a href="https://github.com/Chanhpd/extension">extension</a></b> ↗<br/>
+      <i>Lightweight browser extension toolkit &amp; media utilities built for everyday workflow speed.</i><br/><br/>
+      <code>JavaScript</code> · <code>Browser Extension</code>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>◈ <a href="https://github.com/Chanhpd/extension">extension</a></b> ↗<br/>
-      <i>Lightweight browser extension toolkit &amp; media utilities crafted for everyday workflow speed.</i><br/><br/>
-      <code>JavaScript</code> · <code>Browser Extension</code>
+      <b>◈ <a href="https://github.com/Chanhpd/chinese-laravel">chinese-laravel</a></b> ↗<br/>
+      <i>Backend learning project — RESTful Laravel API powering Chinese language &amp; grammar study apps.</i><br/><br/>
+      <code>PHP</code> · <code>Laravel</code> · <code>Learning</code>
     </td>
     <td width="50%" valign="top">
-      <b>◈ <a href="https://github.com/Chanhpd/Spotify-With-Flutter">Spotify-With-Flutter</a></b> ↗<br/>
-      <i>Atmospheric music streaming client built in Flutter focusing on fluid transitions and clean playback UX.</i><br/><br/>
-      <code>Flutter</code> · <code>Dart</code> · <code>UI Craft</code>
+      <b>◈ <a href="https://github.com/Chanhpd/arrow_puzzle">arrow_puzzle</a></b> ↗<br/>
+      <i>Grid-based 2D puzzle game built as a fun vibe-coding experiment with Flutter &amp; Flame.</i><br/><br/>
+      <code>Flutter</code> · <code>Flame</code> · <code>Vibe Coding</code>
     </td>
   </tr>
 </table>
@@ -103,5 +103,5 @@
 <br/>
 
 <div align="center">
-  <img width="100%" src="./assets/footer-atelier.svg" alt="Phạm Duy Chánh — Footer" />
+  <img width="100%" src="./assets/footer-atelier.svg" alt="Duy Chanh — Footer" />
 </div>

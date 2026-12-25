@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 116" width="900" height="116" role="img" aria-label="Phạm Duy Chánh Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 116" width="900" height="116" role="img" aria-label="Duy Chanh Footer">
   <defs>
     <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B0E17"/>
@@ -34,7 +34,7 @@
 
     <!-- Quiet quote & signature -->
     <text x="450" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#E2E8F0">“Every line of code is a brushstroke — quiet, intentional, enduring.”</text>
-    <text x="450" y="84" text-anchor="middle" font-family="'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.6" fill="#E6C08A">✦   PHẠM DUY CHÁNH  ·  CHANHPD   ✦</text>
+    <text x="450" y="84" text-anchor="middle" font-family="'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.6" fill="#E6C08A">✦   DUY CHANH  ·  CHANHPD   ✦</text>
   </g>
 
   <rect x="1" y="1" width="898" height="114" rx="16" fill="none" stroke="#1F2940" stroke-width="1.2"/>
