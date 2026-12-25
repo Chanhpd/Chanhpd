@@ -1,93 +1,107 @@
-<!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:06B6D4&height=210&section=header&text=Ph%E1%BA%A1m%20Duy%20Ch%C3%A1nh&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Mobile%20Developer%20%7C%20Flutter%20%26%20Android%20%7C%20Full-Stack%20Builder&descAlignY=58&descSize=16&animation=fadeIn" alt="Phạm Duy Chánh Banner" />
+  <img width="100%" src="./assets/hero-atelier.svg" alt="Phạm Duy Chánh — Nocturne Atelier" />
 </div>
 
-<!-- Animated Typing Subtitle -->
-<div align="center">
-  <a href="https://github.com/Chanhpd">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Flutter+%26+Android+Developer+%F0%9F%93%B1;Building+Smooth+60FPS+Cross-Platform+Apps+%E2%9A%A1;Laravel+%2B+Firebase+%2B+Cloud+Backend+Architect+%F0%9F%9B%A0%EF%B8%8F;Indie+Game+(Flame+%2F+Unity)+%26+AI+Workflow+Explorer+%F0%9F%8E%AE" alt="Typing SVG" />
-  </a>
-</div>
+<br/>
 
-<!-- Social & Quick Links -->
 <div align="center">
   <a href="https://portfolio-indol-seven-26.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-0F1422?style=flat-square&logo=vercel&logoColor=E6C08A" alt="Portfolio" />
   </a>
+  &nbsp;
   <a href="mailto:phamduychanh2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-0F1422?style=flat-square&logo=gmail&logoColor=E6C08A" alt="Email" />
   </a>
+  &nbsp;
   <a href="https://www.facebook.com/duy.chanh.19/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/FACEBOOK-0F1422?style=flat-square&logo=facebook&logoColor=E6C08A" alt="Facebook" />
   </a>
-  <img src="https://hits.sh/github.com/Chanhpd/Chanhpd.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=0EA5E9&labelColor=0D1117" alt="Profile Views" />
-</div>
-
----
-
-### 👨‍💻 About Me
-
-Hi, I'm **Phạm Duy Chánh** — a **Mobile Developer** from Vietnam passionate about crafting smooth, high-performance apps and practical software products.
-
-- 📱 **Mobile Craft**: Building cross-platform **Flutter** and native **Android (Kotlin/Java)** apps using clean architectures (**BLoC**, **MVVM**) with deep focus on **60 FPS smoothness**, **0% ANR/Vitals**, local storage (**Hive / SQLite**), **Push Notifications**, and **AdMob** optimization.
-- 🛠️ **Full-Stack & Cloud**: Designing **Laravel (PHP)** & **Python** APIs backed by **Firebase**, **Google Cloud**, and **MySQL**.
-- 🎮 **Game Dev & AI Workflows**: Exploring 2D games with **Flame** & **Unity (C#)** while building shared **AI Agent engineering playbooks** (`agent-shared-brain`) to speed up production delivery.
-- 📬 **Reach me**: [phamduychanh2003@gmail.com](mailto:phamduychanh2003@gmail.com) · 🌐 [Portfolio](https://portfolio-indol-seven-26.vercel.app)
-
----
-
-### 💻 Tech Stack
-
-<div align="center">
-
-| Category | Technologies |
-| :---: | :--- |
-| **📱 Mobile & Game** | <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,unity,cs&theme=dark" alt="Mobile and Game Stack" /> |
-| **🌐 Backend & Web** | <img src="https://skillicons.dev/icons?i=php,laravel,py,js,html,css&theme=dark" alt="Backend and Web Stack" /> |
-| **☁️ Cloud, DB & Tools** | <img src="https://skillicons.dev/icons?i=firebase,gcp,mysql,sqlite,git,github,figma,vscode,androidstudio&theme=dark" alt="Cloud DB and Tools Stack" /> |
-
-</div>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| 🧠 **[agent-shared-brain](https://github.com/Chanhpd/agent-shared-brain)** | Centralized engineering playbooks, AdMob/Vitals diagnostics & bug knowledge base for AI Agents and mobile teams. | `Shell` · `Flutter` · `Android` |
-| 🏹 **[arrow_puzzle](https://github.com/Chanhpd/arrow_puzzle)** | 2D grid-based puzzle escape game with directional mechanics and crisp animations. | `Flutter` · `Dart` · `Flame` |
-| 🏮 **[chinese-laravel](https://github.com/Chanhpd/chinese-laravel)** | RESTful backend API powering Chinese language learning & grammar mobile apps. | `PHP` · `Laravel` · `MySQL` |
-| 🌙 **[lower-brightness](https://github.com/Chanhpd/lower-brightness)** | Native Android night-mode overlay utility for dimming screen brightness below system minimum. | `Kotlin` · `Android` |
-| 🎵 **[Spotify-With-Flutter](https://github.com/Chanhpd/Spotify-With-Flutter)** | Modern music player app inspired by Spotify with clean UI and audio playback. | `Flutter` · `Dart` |
-| 💪 **[Rev-Me](https://github.com/Chanhpd/Rev-Me)** | Health companion app for tracking daily meals and workout routines. | `Kotlin` · `Android` |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chanhpd&theme=tokyonight" alt="GitHub Profile Summary" />
+  &nbsp;
+  <img src="https://hits.sh/github.com/Chanhpd/Chanhpd.svg?style=flat-square&label=VISITORS&color=C8A26A&labelColor=0F1422" alt="Visitors" />
 </div>
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Chanhpd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9" alt="Chanhpd's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chanhpd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
+  <img width="100%" src="./assets/divider.svg" alt="" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Chanhpd&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F472B6&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+  <i>I build mobile apps that feel effortless, indie games that feel alive, and engineering systems that age gracefully.<br/>
+  From 60 FPS Flutter &amp; native Android craft to Unity 2D worlds, Laravel APIs, browser tools, and AI agent playbooks.</i>
 </div>
 
----
-
-### 🏆 GitHub Trophies
+<br/>
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=Chanhpd&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies" />
+  <img width="100%" src="./assets/focus-craft.svg" alt="Curated Disciplines & 2026 Core Focus" />
 </div>
 
-<!-- Footer Wave -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0D1117&height=110&section=footer" alt="Footer Wave" />
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</div>
+
+<h3 align="center">✦ &nbsp; Selected Works &nbsp; ✦</h3>
+
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>◈ <a href="https://github.com/Chanhpd/agent-shared-brain">agent-shared-brain</a></b> ↗<br/>
+      <i>Engineering playbooks, AdMob/Vitals diagnostics &amp; bug memory vault shared across AI Agents and mobile projects.</i><br/><br/>
+      <code>AI Agents</code> · <code>Flutter</code> · <code>Android</code> · <code>Shell</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>◈ <a href="https://github.com/Chanhpd/arrow_puzzle">arrow_puzzle</a></b> ↗<br/>
+      <i>Grid-based 2D puzzle escape game crafted with crisp directional choreography and responsive motion.</i><br/><br/>
+      <code>Flutter</code> · <code>Dart</code> · <code>Flame Engine</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>◈ <a href="https://github.com/Chanhpd/chinese-laravel">chinese-laravel</a></b> ↗<br/>
+      <i>Structured RESTful API backend powering cross-platform Chinese language &amp; grammar learning apps.</i><br/><br/>
+      <code>PHP</code> · <code>Laravel</code> · <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>◈ <a href="https://github.com/Chanhpd/lower-brightness">lower-brightness</a></b> ↗<br/>
+      <i>Minimal native Android night-mode overlay dimming screen luminance smoothly beyond system limits.</i><br/><br/>
+      <code>Kotlin</code> · <code>Android Native</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>◈ <a href="https://github.com/Chanhpd/extension">extension</a></b> ↗<br/>
+      <i>Lightweight browser extension toolkit &amp; media utilities crafted for everyday workflow speed.</i><br/><br/>
+      <code>JavaScript</code> · <code>Browser Extension</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>◈ <a href="https://github.com/Chanhpd/Spotify-With-Flutter">Spotify-With-Flutter</a></b> ↗<br/>
+      <i>Atmospheric music streaming client built in Flutter focusing on fluid transitions and clean playback UX.</i><br/><br/>
+      <code>Flutter</code> · <code>Dart</code> · <code>UI Craft</code>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <img width="100%" src="./assets/divider.svg" alt="" />
+</div>
+
+<h3 align="center">✦ &nbsp; Rhythm &amp; Activity &nbsp; ✦</h3>
+
+<div align="center">
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=Chanhpd&show_icons=true&hide_border=false&border_color=1F2940&border_radius=12&bg_color=0B0E17&title_color=E6C08A&icon_color=7DD3FC&text_color=CBD5E1&ring_color=E6C08A" alt="Chanhpd GitHub Stats" />
+  &nbsp;
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chanhpd&layout=compact&hide_border=false&border_color=1F2940&border_radius=12&bg_color=0B0E17&title_color=E6C08A&text_color=CBD5E1&langs_count=8" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Chanhpd&hide_border=false&border=1F2940&border_radius=12&background=0B0E17&ring=E6C08A&fire=E6C08A&currStreakLabel=E6C08A&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1F2940" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="./assets/footer-atelier.svg" alt="Phạm Duy Chánh — Footer" />
 </div>

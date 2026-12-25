@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 376" width="900" height="376" role="img" aria-label="Curated Disciplines &amp; 2026 Core Focus">
+  <defs>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6C08A"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#E6C08A"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="898" height="374" rx="16" fill="#0B0E17" stroke="#1F2940" stroke-width="1.2"/>
+
+  <!-- Section Heading -->
+  <text x="36" y="38" font-family="'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="3.4" fill="#E6C08A">CURATED DISCIPLINES  ·  2026 FOCUS</text>
+  <text x="36" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#F8FAFC">Where My Craft Lives</text>
+  <text x="864" y="60" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12" fill="#64748B">Audited from recent production &amp; studio work</text>
+
+  <!-- Card 01: Mobile Architecture -->
+  <g transform="translate(36 84)">
+    <rect width="408" height="126" rx="12" fill="#0F1422" stroke="#1F2940" stroke-width="1"/>
+    <text x="20" y="30" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#E6C08A" font-weight="600">01</text>
+    <text x="44" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif" font-size="13" fill="#F8FAFC" font-weight="600" letter-spacing="1.1">MOBILE ARCHITECTURE</text>
+    <text x="388" y="30" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#E6C08A" letter-spacing="1.4">PRIMARY</text>
+
+    <rect x="20" y="44" width="368" height="4" rx="2" fill="#182035"/>
+    <rect x="20" y="44" width="350" height="4" rx="2" fill="url(#bar1)"/>
+
+    <text x="20" y="74" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#94A3B8">60 FPS apps, 0% ANR/Vitals &amp; clean architecture</text>
+    <text x="20" y="104" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">Flutter · Dart · Kotlin · Java · BLoC · MVVM · AdMob</text>
+  </g>
+
+  <!-- Card 02: Indie Game & Interactive -->
+  <g transform="translate(456 84)">
+    <rect width="408" height="126" rx="12" fill="#0F1422" stroke="#1F2940" stroke-width="1"/>
+    <text x="20" y="30" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7DD3FC" font-weight="600">02</text>
+    <text x="44" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif" font-size="13" fill="#F8FAFC" font-weight="600" letter-spacing="1.1">INDIE GAME &amp; INTERACTIVE</text>
+    <text x="388" y="30" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#7DD3FC" letter-spacing="1.4">ACTIVE 2026</text>
+
+    <rect x="20" y="44" width="368" height="4" rx="2" fill="#182035"/>
+    <rect x="20" y="44" width="302" height="4" rx="2" fill="url(#bar2)"/>
+
+    <text x="20" y="74" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#94A3B8">2D pixel-art RPGs, grid puzzles &amp; tactile game feel</text>
+    <text x="20" y="104" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">Unity 6 · C# · Flame Engine · URP 2D · Physics</text>
+  </g>
+
+  <!-- Card 03: Full-Stack, Web & Extensions -->
+  <g transform="translate(36 224)">
+    <rect width="408" height="126" rx="12" fill="#0F1422" stroke="#1F2940" stroke-width="1"/>
+    <text x="20" y="30" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#C4B5FD" font-weight="600">03</text>
+    <text x="44" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif" font-size="13" fill="#F8FAFC" font-weight="600" letter-spacing="1.1">FULL-STACK &amp; EXTENSIONS</text>
+    <text x="388" y="30" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#C4B5FD" letter-spacing="1.4">PRODUCTION</text>
+
+    <rect x="20" y="44" width="368" height="4" rx="2" fill="#182035"/>
+    <rect x="20" y="44" width="313" height="4" rx="2" fill="url(#bar3)"/>
+
+    <text x="20" y="74" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#94A3B8">REST APIs, browser extensions &amp; data tooling</text>
+    <text x="20" y="104" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">PHP · Laravel · JS / TS · Python · Go · REST API</text>
+  </g>
+
+  <!-- Card 04: AI Workflows & Cloud -->
+  <g transform="translate(456 224)">
+    <rect width="408" height="126" rx="12" fill="#0F1422" stroke="#1F2940" stroke-width="1"/>
+    <text x="20" y="30" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#5EEAD4" font-weight="600">04</text>
+    <text x="44" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif" font-size="13" fill="#F8FAFC" font-weight="600" letter-spacing="1.1">AI SYSTEMS &amp; CLOUD</text>
+    <text x="388" y="30" text-anchor="end" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#5EEAD4" letter-spacing="1.4">RISING EDGE</text>
+
+    <rect x="20" y="44" width="368" height="4" rx="2" fill="#182035"/>
+    <rect x="20" y="44" width="294" height="4" rx="2" fill="url(#bar4)"/>
+
+    <text x="20" y="74" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#94A3B8">Agent playbooks, automated QA &amp; cloud backends</text>
+    <text x="20" y="104" font-family="'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">AI Agents · MCP · Firebase · GCP · MySQL · SQLite</text>
+  </g>
+</svg>
