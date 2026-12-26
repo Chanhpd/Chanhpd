@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 62" width="960" height="62" role="img" aria-label="Fresh Botanical Tech Marquee">
+  <defs>
+    <style>
+      .gTrack { animation: gardenScroll 24s linear infinite; }
+      @keyframes gardenScroll {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-1140px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .gTrack { animation: none !important; }
+      }
+    </style>
+    <clipPath id="gMqClip">
+      <rect x="1" y="1" width="958" height="60" rx="18"/>
+    </clipPath>
+    <linearGradient id="gFadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDF4" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#F0FDF4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0FDF4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F0FDF4" stop-opacity="1"/>
+    </linearGradient>
+
+    <g id="miniFlower">
+      <circle cx="0" cy="-3.5" r="2.4" fill="#FB7185"/>
+      <circle cx="3.5" cy="0" r="2.4" fill="#FDA4AF"/>
+      <circle cx="0" cy="3.5" r="2.4" fill="#FB7185"/>
+      <circle cx="-3.5" cy="0" r="2.4" fill="#FDA4AF"/>
+      <circle cx="0" cy="0" r="1.8" fill="#FBBF24"/>
+    </g>
+    <path id="miniLeaf" d="M-5 3 C-3 -4, 3 -5, 6 -3 C4 3, -1 5, -5 3 Z" fill="#10B981"/>
+
+    <g id="gardenItems" font-family="'SF Mono', 'Fira Code', Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.6">
+      <use href="#miniLeaf" x="18" y="31"/>
+      <text x="34" y="35" fill="#064E3B">FLUTTER</text>
+      <use href="#miniFlower" x="118" y="31"/>
+      <text x="134" y="35" fill="#047857">DART</text>
+      <use href="#miniLeaf" x="192" y="31"/>
+      <text x="208" y="35" fill="#064E3B">KOTLIN</text>
+      <use href="#miniFlower" x="284" y="31"/>
+      <text x="300" y="35" fill="#047857">ANDROID NATIVE</text>
+      <use href="#miniLeaf" x="444" y="31"/>
+      <text x="460" y="35" fill="#064E3B">AI AGENTS &amp; MCP</text>
+      <use href="#miniFlower" x="610" y="31"/>
+      <text x="626" y="35" fill="#047857">FIREBASE</text>
+      <use href="#miniLeaf" x="716" y="31"/>
+      <text x="732" y="35" fill="#064E3B">BLOC · MVVM</text>
+      <use href="#miniFlower" x="850" y="31"/>
+      <text x="866" y="35" fill="#B45309">LARAVEL (LEARNING)</text>
+      <use href="#miniLeaf" x="1032" y="31"/>
+      <text x="1048" y="35" fill="#BE123C">VIBE GAME</text>
+    </g>
+  </defs>
+
+  <g clip-path="url(#gMqClip)">
+    <rect width="960" height="62" fill="#F0FDF4"/>
+    <g class="gTrack">
+      <use href="#gardenItems" x="0" y="0"/>
+      <use href="#gardenItems" x="1140" y="0"/>
+    </g>
+    <rect x="0" y="0" width="92" height="62" fill="url(#gFadeL)"/>
+    <rect x="868" y="0" width="92" height="62" fill="url(#gFadeR)"/>
+  </g>
+  <rect x="1" y="1" width="958" height="60" rx="18" fill="none" stroke="#BBF7D0" stroke-width="1.4"/>
+</svg>

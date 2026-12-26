@@ -1,64 +1,64 @@
 <div align="center">
-  <img width="100%" src="./assets/hero-kinetic.svg" alt="Duy Chanh — Aurora Liquid-Glass Kinetic Hero" />
+  <img width="100%" src="./assets/hero-garden.svg" alt="Duy Chanh — Sunlit Botanical Studio" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://portfolio-indol-seven-26.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-065F46?style=for-the-badge&logo=vercel&logoColor=A7F3D0" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="mailto:phamduychanh2003@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0B1120?style=for-the-badge&logo=gmail&logoColor=22C55E" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-059669?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
   </a>
   &nbsp;
   <a href="https://www.facebook.com/duy.chanh.19/">
-    <img src="https://img.shields.io/badge/FACEBOOK-0B1120?style=for-the-badge&logo=facebook&logoColor=A78BFA" alt="Facebook" />
+    <img src="https://img.shields.io/badge/FACEBOOK-15803D?style=for-the-badge&logo=facebook&logoColor=FFFFFF" alt="Facebook" />
   </a>
   &nbsp;
-  <img src="https://hits.sh/github.com/Chanhpd/Chanhpd.svg?style=for-the-badge&label=VIEWS&color=06B6D4&labelColor=0B1120" alt="Profile Views" />
+  <img src="https://hits.sh/github.com/Chanhpd/Chanhpd.svg?style=for-the-badge&label=VISITORS&color=10B981&labelColor=064E3B" alt="Profile Views" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="./assets/marquee-stack.svg" alt="Kinetic Tech Stack Marquee" />
+  <img width="100%" src="./assets/marquee-garden.svg" alt="Fresh Botanical Tech Marquee" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="./assets/bento-studio.svg" alt="Duy Chanh Asymmetric Bento Dashboard" />
+  <img width="100%" src="./assets/bento-garden.svg" alt="Duy Chanh Sunlit Botanical Bento Dashboard" />
 </div>
 
 <br/>
 
-<h3 align="center">SELECTED WORKS</h3>
+<h3 align="center">✿ &nbsp; Selected Works &nbsp; ✿</h3>
 
 <div align="center">
 <table>
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Chanhpd/agent-shared-brain">agent-shared-brain</a></b> ↗<br/>
-      <sub>Engineering playbooks, AdMob/Vitals diagnostics &amp; bug memory vault shared across AI Agents and mobile teams.</sub><br/><br/>
+      <sub>Engineering playbooks, AdMob/Vitals diagnostics &amp; bug memory vault shared across AI Agents and mobile projects.</sub><br/><br/>
       <code>AI Agents</code> · <code>Flutter</code> · <code>Android</code> · <code>Shell</code>
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Chanhpd/Spotify-With-Flutter">Spotify-With-Flutter</a></b> ↗<br/>
-      <sub>Fluid music streaming client built in Flutter focusing on smooth motion and clean playback UX.</sub><br/><br/>
+      <sub>Smooth music streaming app built in Flutter focusing on fluid motion and friendly playback UX.</sub><br/><br/>
       <code>Flutter</code> · <code>Dart</code> · <code>Mobile UI</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Chanhpd/lower-brightness">lower-brightness</a></b> ↗<br/>
-      <sub>Minimal native Android night-mode overlay dimming screen brightness beyond system minimum.</sub><br/><br/>
+      <sub>Minimal native Android night-mode overlay dimming screen brightness comfortably beyond system limits.</sub><br/><br/>
       <code>Kotlin</code> · <code>Android Native</code>
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Chanhpd/extension">extension</a></b> ↗<br/>
-      <sub>Lightweight browser extension toolkit &amp; media utilities built for everyday workflow speed.</sub><br/><br/>
+      <sub>Lightweight browser extension toolkit &amp; everyday media utilities crafted for workflow speed.</sub><br/><br/>
       <code>JavaScript</code> · <code>Browser Extension</code>
     </td>
   </tr>
@@ -79,22 +79,22 @@
 
 <br/>
 
-<h3 align="center">LIVE TELEMETRY</h3>
+<h3 align="center">✿ &nbsp; Garden Stats &nbsp; ✿</h3>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Chanhpd&show_icons=true&hide_border=false&border_color=1E293B&border_radius=16&bg_color=020617&title_color=38BDF8&icon_color=22C55E&text_color=E2E8F0&ring_color=38BDF8" alt="Chanhpd GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Chanhpd&show_icons=true&hide_border=false&border_color=BBF7D0&border_radius=16&bg_color=F0FDF4&title_color=065F46&icon_color=10B981&text_color=1E293B&ring_color=10B981" alt="Chanhpd GitHub Stats" />
   &nbsp;
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chanhpd&layout=compact&hide_border=false&border_color=1E293B&border_radius=16&bg_color=020617&title_color=A78BFA&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Chanhpd&layout=compact&hide_border=false&border_color=BBF7D0&border_radius=16&bg_color=F0FDF4&title_color=065F46&text_color=1E293B&langs_count=8" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Chanhpd&hide_border=false&border=1E293B&border_radius=16&background=020617&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Chanhpd&hide_border=false&border=BBF7D0&border_radius=16&background=F0FDF4&ring=10B981&fire=F59E0B&currStreakLabel=065F46&sideLabels=334155&currStreakNum=064E3B&sideNums=064E3B&dates=64748B&stroke=D1FAE5" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="./assets/footer-kinetic.svg" alt="Duy Chanh — Aurora Wave Footer" />
+  <img width="100%" src="./assets/footer-garden.svg" alt="Duy Chanh — Botanical Meadow Footer" />
 </div>

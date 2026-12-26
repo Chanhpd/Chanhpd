@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Duy Chanh — Fresh Botanical Garden Hero">
+  <defs>
+    <style>
+      .sunOrb { animation: sunFloat 12s ease-in-out infinite; }
+      .mintOrb { animation: mintFloat 15s ease-in-out infinite; }
+      .swaySlow { transform-box: fill-box; transform-origin: bottom center; animation: leafSway 6.5s ease-in-out infinite; }
+      .swayMed { transform-box: fill-box; transform-origin: bottom center; animation: leafSway 5.2s ease-in-out 0.8s infinite; }
+      .swayFast { transform-box: fill-box; transform-origin: bottom center; animation: leafSway 4.4s ease-in-out 1.4s infinite; }
+      .bloomSpin { transform-box: fill-box; transform-origin: center; animation: gentleSpin 26s linear infinite; }
+      .bloomSpinRev { transform-box: fill-box; transform-origin: center; animation: gentleSpinRev 32s linear infinite; }
+      .wingL { transform-box: fill-box; transform-origin: right center; animation: flapL 0.42s ease-in-out infinite; }
+      .wingR { transform-box: fill-box; transform-origin: left center; animation: flapR 0.42s ease-in-out infinite; }
+      .word1 { animation: popIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) both; }
+      .word2 { animation: popIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
+      .role1 { animation: roleFade 9s ease-in-out 0s infinite; opacity: 0; }
+      .role2 { animation: roleFade 9s ease-in-out 3s infinite; opacity: 0; }
+      .role3 { animation: roleFade 9s ease-in-out 6s infinite; opacity: 0; }
+      .sproutPulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-out infinite; }
+
+      @keyframes sunFloat {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(-24px, 16px) scale(1.08); }
+      }
+      @keyframes mintFloat {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(28px, -18px) scale(1.1); }
+      }
+      @keyframes leafSway {
+        0%, 100% { transform: rotate(-3.5deg); }
+        50% { transform: rotate(4.2deg); }
+      }
+      @keyframes gentleSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes gentleSpinRev {
+        0% { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+      @keyframes flapL {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.32); }
+      }
+      @keyframes flapR {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.32); }
+      }
+      @keyframes popIn {
+        0% { opacity: 0; transform: translateY(18px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes roleFade {
+        0% { opacity: 0; transform: translateY(8px); }
+        7%, 28% { opacity: 1; transform: translateY(0px); }
+        34%, 100% { opacity: 0; transform: translateY(-8px); }
+      }
+      @keyframes pulseDot {
+        0% { transform: scale(1); opacity: 0.85; }
+        100% { transform: scale(2.6); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .role1 { opacity: 1 !important; }
+        .role2, .role3 { opacity: 0 !important; }
+      }
+    </style>
+
+    <clipPath id="gardenClip">
+      <rect x="1.5" y="1.5" width="957" height="357" rx="26"/>
+    </clipPath>
+
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="44"/>
+    </filter>
+
+    <linearGradient id="morningSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FEF9"/>
+      <stop offset="52%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="-30%" y1="0%" x2="130%" y2="0%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="35%" stop-color="#059669"/>
+      <stop offset="65%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+      <animate attributeName="x1" values="-60%;20%;-60%" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;180%;100%" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="hillBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BBF7D0"/>
+      <stop offset="100%" stop-color="#86EFAC"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="60%" stop-color="#A7F3D0"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+
+    <!-- Breeze Paths for Drifting Petals & Butterfly -->
+    <path id="petalPath1" d="M 940,56 C 780,104 680,48 540,118 C 420,178 290,148 120,210" fill="none"/>
+    <path id="petalPath2" d="M 920,148 C 790,112 690,192 560,162 C 440,134 340,224 180,260" fill="none"/>
+    <path id="petalPath3" d="M 880,24 C 760,72 670,22 570,74 C 480,120 390,82 280,136" fill="none"/>
+    <path id="butterflyPath" d="M 650,126 C 686,78 756,74 794,112 C 830,148 776,192 722,166 C 674,142 622,164 650,126 Z" fill="none"/>
+  </defs>
+
+  <g clip-path="url(#gardenClip)">
+    <!-- Sunlit Morning Background -->
+    <rect width="960" height="360" fill="url(#morningSky)"/>
+
+    <!-- Soft Sunbeam & Foliage Glows -->
+    <g filter="url(#softBlur)">
+      <ellipse class="sunOrb" cx="810" cy="64" rx="190" ry="130" fill="#FDE68A" opacity="0.55"/>
+      <ellipse class="mintOrb" cx="150" cy="310" rx="220" ry="120" fill="#6EE7B7" opacity="0.42"/>
+      <ellipse cx="640" cy="280" rx="180" ry="100" fill="#FDA4AF" opacity="0.22"/>
+    </g>
+
+    <!-- Subtle Botanical Dot Texture -->
+    <g fill="#10B981" fill-opacity="0.16">
+      <circle cx="520" cy="46" r="2.2"/><circle cx="554" cy="38" r="1.5"/>
+      <circle cx="598" cy="58" r="2"/><circle cx="480" cy="76" r="1.5"/>
+      <circle cx="622" cy="96" r="1.8"/><circle cx="540" cy="92" r="1.5"/>
+    </g>
+
+    <!-- Rolling Sunlit Meadow Hills -->
+    <path d="M0 302 C180 264, 380 318, 590 278 C730 250, 845 244, 960 272 L960 360 L0 360 Z" fill="url(#hillBack)" opacity="0.65"/>
+    <path d="M0 320 C220 292, 430 338, 670 296 C790 276, 885 284, 960 300 L960 360 L0 360 Z" fill="url(#hillFront)" opacity="0.88"/>
+
+    <!-- RIGHT-SIDE BOTANICAL GARDEN ARRANGEMENT -->
+    <!-- Back Tall Tropical Leaf Branch -->
+    <g class="swaySlow">
+      <path d="M842 356 Q852 240 896 112" fill="none" stroke="#15803D" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M884 148 C918 134, 944 106, 948 80 C916 86, 888 112, 884 148 Z" fill="#10B981" opacity="0.88"/>
+      <path d="M876 176 C842 152, 822 120, 826 92 C856 104, 878 138, 876 176 Z" fill="#059669" opacity="0.86"/>
+      <path d="M866 212 C912 198, 946 174, 954 142 C918 148, 880 176, 866 212 Z" fill="#15803D" opacity="0.9"/>
+      <path d="M858 242 C814 218, 792 184, 794 152 C828 164, 854 202, 858 242 Z" fill="#34D399" opacity="0.85"/>
+      <path d="M852 276 C902 264, 938 240, 950 206 C912 212, 872 242, 852 276 Z" fill="#059669" opacity="0.88"/>
+    </g>
+
+    <!-- Mid Swaying Botanical Fern / Vine -->
+    <g class="swayMed">
+      <path d="M746 356 Q726 268 686 196" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M718 270 C680 264, 654 242, 646 218 C678 220, 708 242, 718 270 Z" fill="#34D399" opacity="0.86"/>
+      <path d="M726 286 C762 274, 788 248, 794 222 C762 228, 736 254, 726 286 Z" fill="#10B981" opacity="0.85"/>
+      <path d="M700 228 C666 220, 644 198, 640 174 C670 178, 694 200, 700 228 Z" fill="#059669" opacity="0.82"/>
+      <path d="M686 196 C666 176, 666 146, 682 126 C700 144, 702 174, 686 196 Z" fill="#6EE7B7" opacity="0.92"/>
+    </g>
+
+    <!-- Foreground Leaf Accent -->
+    <g class="swayFast">
+      <path d="M800 358 Q790 294 770 238" fill="none" stroke="#047857" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M784 294 C746 284, 724 258, 720 232 C752 238, 778 264, 784 294 Z" fill="#047857" opacity="0.82"/>
+      <path d="M788 308 C824 298, 848 274, 854 248 C822 254, 796 278, 788 308 Z" fill="#10B981" opacity="0.88"/>
+    </g>
+
+    <!-- Blooming Sakura-Peach Flower #1 (Large) -->
+    <g transform="translate(772 228)">
+      <g class="bloomSpin">
+        <ellipse cx="0" cy="-18" rx="10" ry="15" fill="#FDA4AF"/>
+        <ellipse cx="0" cy="-18" rx="10" ry="15" fill="#FB7185" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-18" rx="10" ry="15" fill="#FDA4AF" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-18" rx="10" ry="15" fill="#FECDD3" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-18" rx="10" ry="15" fill="#FDA4AF" transform="rotate(288)"/>
+        <circle r="8.5" fill="#FBBF24"/>
+        <circle r="4.5" fill="#FEF3C7"/>
+      </g>
+    </g>
+
+    <!-- Blooming Cream Daisy #2 (Medium) -->
+    <g transform="translate(886 194)">
+      <g class="bloomSpinRev">
+        <ellipse cx="0" cy="-14" rx="7.5" ry="12" fill="#FFFFFF"/>
+        <ellipse cx="0" cy="-14" rx="7.5" ry="12" fill="#FEF9C3" transform="rotate(60)"/>
+        <ellipse cx="0" cy="-14" rx="7.5" ry="12" fill="#FFFFFF" transform="rotate(120)"/>
+        <ellipse cx="0" cy="-14" rx="7.5" ry="12" fill="#FEF9C3" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-14" rx="7.5" ry="12" fill="#FFFFFF" transform="rotate(240)"/>
+        <ellipse cx="0" cy="-14" rx="7.5" ry="12" fill="#FEF9C3" transform="rotate(300)"/>
+        <circle r="6.8" fill="#F59E0B"/>
+        <circle r="3.2" fill="#FDE68A"/>
+      </g>
+    </g>
+
+    <!-- Blooming Mini Blossom #3 -->
+    <g transform="translate(692 268)">
+      <g class="bloomSpin">
+        <ellipse cx="0" cy="-10" rx="5.5" ry="8.5" fill="#FECDD3"/>
+        <ellipse cx="0" cy="-10" rx="5.5" ry="8.5" fill="#FDA4AF" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-10" rx="5.5" ry="8.5" fill="#FECDD3" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-10" rx="5.5" ry="8.5" fill="#FDA4AF" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-10" rx="5.5" ry="8.5" fill="#FECDD3" transform="rotate(288)"/>
+        <circle r="4.8" fill="#FBBF24"/>
+      </g>
+    </g>
+
+    <!-- Blooming Mini Daisy #4 (Bottom Left Accent) -->
+    <g transform="translate(82 326)">
+      <g class="bloomSpinRev">
+        <ellipse cx="0" cy="-8" rx="4.2" ry="7" fill="#FFFFFF"/>
+        <ellipse cx="0" cy="-8" rx="4.2" ry="7" fill="#FFFFFF" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-8" rx="4.2" ry="7" fill="#FFFFFF" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-8" rx="4.2" ry="7" fill="#FFFFFF" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-8" rx="4.2" ry="7" fill="#FFFFFF" transform="rotate(288)"/>
+        <circle r="3.6" fill="#F59E0B"/>
+      </g>
+    </g>
+
+    <!-- Cute Animated Fluttering Butterfly -->
+    <g>
+      <animateMotion dur="11s" repeatCount="indefinite" rotate="auto-reverse">
+        <mpath href="#butterflyPath"/>
+      </animateMotion>
+      <g transform="scale(0.95)">
+        <g class="wingL">
+          <ellipse cx="-8" cy="-4" rx="8.5" ry="6" fill="#FBBF24" opacity="0.92"/>
+          <ellipse cx="-6.5" cy="4" rx="6" ry="4.5" fill="#FB7185" opacity="0.88"/>
+        </g>
+        <g class="wingR">
+          <ellipse cx="8" cy="-4" rx="8.5" ry="6" fill="#FBBF24" opacity="0.92"/>
+          <ellipse cx="6.5" cy="4" rx="6" ry="4.5" fill="#FB7185" opacity="0.88"/>
+        </g>
+        <ellipse cx="0" cy="0" rx="2" ry="7" fill="#064E3B"/>
+      </g>
+    </g>
+
+    <!-- Drifting Petals & Leaves in the Breeze -->
+    <g opacity="0.85">
+      <ellipse rx="6" ry="3.2" fill="#FDA4AF">
+        <animateMotion dur="9.5s" repeatCount="indefinite" rotate="auto"><mpath href="#petalPath1"/></animateMotion>
+      </ellipse>
+      <ellipse rx="5.5" ry="2.8" fill="#34D399">
+        <animateMotion dur="11.5s" begin="2.5s" repeatCount="indefinite" rotate="auto"><mpath href="#petalPath2"/></animateMotion>
+      </ellipse>
+      <ellipse rx="5" ry="2.8" fill="#FDE68A">
+        <animateMotion dur="10.2s" begin="5s" repeatCount="indefinite" rotate="auto"><mpath href="#petalPath3"/></animateMotion>
+      </ellipse>
+      <ellipse rx="4.8" ry="2.5" fill="#FB7185">
+        <animateMotion dur="12s" begin="6.5s" repeatCount="indefinite" rotate="auto"><mpath href="#petalPath1"/></animateMotion>
+      </ellipse>
+    </g>
+
+    <!-- LEFT: FRESH FRIENDLY EDITORIAL HERO -->
+    <g transform="translate(52 44)">
+      <rect width="246" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.9" stroke="#A7F3D0" stroke-width="1.2"/>
+      <circle class="sproutPulse" cx="20" cy="16" r="4" fill="#10B981"/>
+      <circle cx="20" cy="16" r="4" fill="#059669"/>
+      <text x="34" y="20" font-family="'SF Mono', 'Fira Code', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#065F46">HELLO · VIETNAM · FRESH CRAFT</text>
+    </g>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Rounded', 'SF Pro Display', 'Segoe UI', Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="-1.6">
+      <text class="word1" x="50" y="154" fill="url(#nameGrad)">Duy</text>
+      <text class="word2" x="188" y="154" fill="url(#nameGrad)">Chanh</text>
+    </g>
+
+    <g font-family="'SF Mono', 'Fira Code', Menlo, monospace" font-size="13.8" font-weight="600">
+      <text class="role1" x="52" y="198" fill="#065F46">
+        <tspan fill="#10B981">✿</tspan> Mobile Developer · Flutter &amp; Native Android
+      </text>
+      <text class="role2" x="52" y="198" fill="#065F46">
+        <tspan fill="#059669">✿</tspan> Smooth 60 FPS Craft &amp; AI Agent Workflows
+      </text>
+      <text class="role3" x="52" y="198" fill="#065F46">
+        <tspan fill="#D97706">✿</tspan> Learning Backend · Vibe-Coding 2D Games
+      </text>
+    </g>
+
+    <text x="52" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif" font-size="14.5" fill="#334155">
+      Growing clean mobile apps, learning every day, and vibe-coding playful ideas with joy.
+    </text>
+
+    <g transform="translate(52 266)" font-family="'SF Mono', Menlo, monospace" font-size="11" font-weight="700">
+      <rect x="0" y="0" width="112" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#86EFAC" stroke-width="1.2"/>
+      <circle cx="16" cy="16" r="4" fill="#10B981"/>
+      <text x="28" y="20" fill="#064E3B">Flutter</text>
+
+      <rect x="122" y="0" width="112" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#86EFAC" stroke-width="1.2"/>
+      <circle cx="138" cy="16" r="4" fill="#059669"/>
+      <text x="150" y="20" fill="#064E3B">Android</text>
+
+      <rect x="244" y="0" width="128" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#FDE68A" stroke-width="1.2"/>
+      <circle cx="260" cy="16" r="4" fill="#F59E0B"/>
+      <text x="272" y="20" fill="#064E3B">AI Agents</text>
+
+      <rect x="382" y="0" width="128" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#FECDD3" stroke-width="1.2"/>
+      <circle cx="398" cy="16" r="4" fill="#FB7185"/>
+      <text x="410" y="20" fill="#064E3B">Vibe Code</text>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="957" height="357" rx="26" fill="none" stroke="#BBF7D0" stroke-width="1.6"/>
+</svg>
